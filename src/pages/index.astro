@@ -1,0 +1,285 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="RHU Bloodletting Volunteer System — Santa Maria, Laguna">
+
+<!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="/" class="nav-brand">
+      <img src="/logo.png" alt="RHU Santa Maria Logo" class="nav-logo">
+      <span>RHU Santa Maria</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="/app" class="btn-nav">Get Started</a>
+    </div>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-bg">
+    <!-- Decorative SVG background -->
+    <svg class="hero-svg-bg" viewBox="0 0 1440 400" preserveAspectRatio="none">
+      <path d="M0,100 C360,200 720,0 1080,100 C1260,150 1380,80 1440,120 L1440,400 L0,400 Z" fill="rgba(255,255,255,0.08)"/>
+      <path d="M0,200 C240,120 480,280 720,180 C960,80 1200,240 1440,160 L1440,400 L0,400 Z" fill="rgba(255,255,255,0.05)"/>
+    </svg>
+  </div>
+  <div class="hero-content">
+    <img src="/logo.png" alt="Rural Health Unit Santa Maria Laguna" class="hero-logo">
+    <h1>Bloodletting Volunteer<br>Management System</h1>
+    <p class="hero-subtitle">Rural Health Unit — Santa Maria, Laguna</p>
+    <p class="hero-desc">Streamline your blood donation volunteer tracking, manage records efficiently, and generate real-time statistics for better healthcare delivery.</p>
+    <a href="/app" class="btn-hero">
+      Get Started
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- SVG Dashboard Features -->
+<section id="features" class="features">
+  <div class="section-container">
+    <h2 class="section-title">System Features</h2>
+    <p class="section-subtitle">Everything you need to manage bloodletting volunteers efficiently</p>
+    <div class="features-grid">
+
+      <!-- Feature 1: Blood Type Tracking -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 80 80" fill="none">
+            <circle cx="40" cy="40" r="38" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+            <path d="M40 16C40 16 24 34 24 44C24 52.8 31.2 60 40 60C48.8 60 56 52.8 56 44C56 34 40 16 40 16Z" fill="#c62828"/>
+            <path d="M40 54C34.5 54 30 49.5 30 44C30 43.2 30.7 42.5 31.5 42.5C32.3 42.5 33 43.2 33 44C33 47.9 36.1 51 40 51C40.8 51 41.5 51.7 41.5 52.5C41.5 53.3 40.8 54 40 54Z" fill="#ef9a9a"/>
+            <text x="40" y="45" text-anchor="middle" font-size="8" font-weight="bold" fill="white">A+ B+</text>
+          </svg>
+        </div>
+        <h3>Blood Type Tracking</h3>
+        <p>Track all 8 blood types (A+, A-, B+, B-, AB+, AB-, O+, O-) with real-time counts and easy categorization.</p>
+      </div>
+
+      <!-- Feature 2: Volunteer Database -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 80 80" fill="none">
+            <circle cx="40" cy="40" r="38" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+            <circle cx="40" cy="28" r="8" fill="#2e7d32"/>
+            <circle cx="24" cy="32" r="6" fill="#4caf50"/>
+            <circle cx="56" cy="32" r="6" fill="#4caf50"/>
+            <path d="M40 38C32 38 26 43 26 50V56H54V50C54 43 48 38 40 38Z" fill="#2e7d32"/>
+            <path d="M24 40C19 40 14 44 14 49V54H26V50C26 45.5 27.5 42 30 40H24Z" fill="#4caf50"/>
+            <path d="M56 40C61 40 66 44 66 49V54H54V50C54 45.5 52.5 42 50 40H56Z" fill="#4caf50"/>
+          </svg>
+        </div>
+        <h3>Volunteer Database</h3>
+        <p>Comprehensive volunteer records with name, age, sex, blood type, address, and contact information all in one place.</p>
+      </div>
+
+      <!-- Feature 3: Statistics Dashboard -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 80 80" fill="none">
+            <circle cx="40" cy="40" r="38" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+            <rect x="16" y="46" width="10" height="16" rx="2" fill="#4caf50"/>
+            <rect x="29" y="36" width="10" height="26" rx="2" fill="#2e7d32"/>
+            <rect x="42" y="26" width="10" height="36" rx="2" fill="#4caf50"/>
+            <rect x="55" y="38" width="10" height="24" rx="2" fill="#2e7d32"/>
+            <line x1="14" y1="64" x2="68" y2="64" stroke="#1b5e20" stroke-width="2"/>
+            <polyline points="18,44 34,34 48,24 60,36" stroke="#1b5e20" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="18" cy="44" r="2" fill="#1b5e20"/>
+            <circle cx="34" cy="34" r="2" fill="#1b5e20"/>
+            <circle cx="48" cy="24" r="2" fill="#1b5e20"/>
+            <circle cx="60" cy="36" r="2" fill="#1b5e20"/>
+          </svg>
+        </div>
+        <h3>Real-time Statistics</h3>
+        <p>Interactive bar charts showing volunteer distribution by blood type, updated instantly as records change.</p>
+      </div>
+
+      <!-- Feature 4: Reports & Printing -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 80 80" fill="none">
+            <circle cx="40" cy="40" r="38" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+            <rect x="22" y="14" width="36" height="44" rx="3" fill="white" stroke="#2e7d32" stroke-width="2"/>
+            <line x1="30" y1="24" x2="50" y2="24" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+            <line x1="30" y1="31" x2="50" y2="31" stroke="#a5d6a7" stroke-width="2" stroke-linecap="round"/>
+            <line x1="30" y1="38" x2="50" y2="38" stroke="#a5d6a7" stroke-width="2" stroke-linecap="round"/>
+            <line x1="30" y1="45" x2="42" y2="45" stroke="#a5d6a7" stroke-width="2" stroke-linecap="round"/>
+            <rect x="18" y="50" width="44" height="16" rx="3" fill="#2e7d32"/>
+            <rect x="32" y="58" width="16" height="4" rx="1" fill="#e8f5e9"/>
+          </svg>
+        </div>
+        <h3>Reports & Printing</h3>
+        <p>Generate printable volunteer lists with one click. Filter and sort data before printing for customized reports.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+  <div class="section-container">
+    <div class="about-content">
+      <div class="about-text">
+        <h2 class="section-title">About the System</h2>
+        <p>The RHU Bloodletting Volunteer Management System is designed for healthcare professionals at the Rural Health Unit of Santa Maria, Laguna. It provides a secure, user-friendly platform for nurses to manage blood donation volunteer records.</p>
+        <ul class="about-list">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+            Secure nurse login and registration
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+            Advanced search and filter options
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+            Alphabetical sorting capabilities
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+            Visual blood type distribution charts
+          </li>
+        </ul>
+      </div>
+      <div class="about-visual">
+        <svg viewBox="0 0 300 220" fill="none" class="about-svg">
+          <!-- Stylized dashboard preview -->
+          <rect x="10" y="10" width="280" height="200" rx="12" fill="white" stroke="#2e7d32" stroke-width="2"/>
+          <!-- Header bar -->
+          <rect x="10" y="10" width="280" height="35" rx="12" fill="#2e7d32"/>
+          <rect x="10" y="33" width="280" height="12" fill="#2e7d32"/>
+          <circle cx="30" cy="27" r="8" fill="rgba(255,255,255,0.3)"/>
+          <rect x="45" y="22" width="80" height="10" rx="3" fill="rgba(255,255,255,0.5)"/>
+          <!-- Table rows -->
+          <rect x="25" y="58" width="250" height="8" rx="2" fill="#e8f5e9"/>
+          <rect x="25" y="74" width="250" height="8" rx="2" fill="#f1f8f2"/>
+          <rect x="25" y="90" width="250" height="8" rx="2" fill="#e8f5e9"/>
+          <rect x="25" y="106" width="250" height="8" rx="2" fill="#f1f8f2"/>
+          <rect x="25" y="122" width="250" height="8" rx="2" fill="#e8f5e9"/>
+          <!-- Mini chart -->
+          <rect x="25" y="145" width="25" height="50" rx="3" fill="#4caf50"/>
+          <rect x="58" y="155" width="25" height="40" rx="3" fill="#2e7d32"/>
+          <rect x="91" y="140" width="25" height="55" rx="3" fill="#4caf50"/>
+          <rect x="124" y="165" width="25" height="30" rx="3" fill="#2e7d32"/>
+          <rect x="157" y="150" width="25" height="45" rx="3" fill="#4caf50"/>
+          <rect x="190" y="170" width="25" height="25" rx="3" fill="#2e7d32"/>
+          <rect x="223" y="135" width="25" height="60" rx="3" fill="#4caf50"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="section-container">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <img src="/logo.png" alt="RHU Logo" class="footer-logo">
+        <div>
+          <strong>Rural Health Unit</strong>
+          <p>Santa Maria, Laguna</p>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; 2026 RHU Bloodletting Volunteer Management System. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  /* Navigation */
+  .navbar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(10px);border-bottom:1px solid #e0e0e0;padding:0 20px;}
+  .nav-container{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;height:65px;}
+  .nav-brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:#2e7d32;}
+  .nav-logo{width:40px;height:40px;border-radius:50%;object-fit:cover;}
+  .nav-links{display:flex;align-items:center;gap:28px;}
+  .nav-links a{font-weight:500;color:#555;transition:color 0.2s;}
+  .nav-links a:hover{color:#2e7d32;}
+  .btn-nav{background:#2e7d32;color:white !important;padding:8px 22px;border-radius:6px;font-weight:600;transition:background 0.2s;}
+  .btn-nav:hover{background:#1b5e20;}
+  .mobile-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:5px;}
+  .mobile-toggle span{display:block;width:24px;height:2.5px;background:#333;border-radius:2px;transition:0.3s;}
+
+  /* Hero */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1b5e20 0%,#2e7d32 40%,#388e3c 70%,#43a047 100%);color:white;text-align:center;overflow:hidden;padding:100px 20px 60px;}
+  .hero-bg{position:absolute;inset:0;pointer-events:none;}
+  .hero-svg-bg{position:absolute;bottom:0;left:0;width:100%;height:100%;}
+  .hero-content{position:relative;z-index:1;max-width:700px;}
+  .hero-logo{width:140px;height:140px;border-radius:50%;border:4px solid rgba(255,255,255,0.3);box-shadow:0 8px 32px rgba(0,0,0,0.2);margin-bottom:24px;background:white;object-fit:cover;animation:float 3s ease-in-out infinite;}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .hero h1{font-size:clamp(28px,5vw,48px);font-weight:800;margin-bottom:12px;line-height:1.2;}
+  .hero-subtitle{font-size:18px;opacity:0.9;margin-bottom:16px;font-weight:500;}
+  .hero-desc{font-size:16px;opacity:0.85;margin-bottom:32px;max-width:550px;margin-left:auto;margin-right:auto;line-height:1.7;}
+  .btn-hero{display:inline-flex;align-items:center;gap:8px;background:white;color:#2e7d32;padding:14px 36px;border-radius:8px;font-size:17px;font-weight:700;transition:all 0.3s;box-shadow:0 4px 16px rgba(0,0,0,0.15);}
+  .btn-hero:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(0,0,0,0.2);background:#f1f8f2;}
+
+  /* Features */
+  .features{padding:80px 20px;background:white;}
+  .section-container{max-width:1100px;margin:auto;}
+  .section-title{font-size:clamp(24px,4vw,36px);color:#1b5e20;text-align:center;margin-bottom:12px;font-weight:800;}
+  .section-subtitle{text-align:center;color:#666;font-size:17px;margin-bottom:48px;max-width:500px;margin-left:auto;margin-right:auto;}
+  .features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;}
+  .feature-card{background:#f8fdf8;border:1px solid #e8f5e9;border-radius:12px;padding:32px 24px;text-align:center;transition:all 0.3s;}
+  .feature-card:hover{transform:translateY(-6px);box-shadow:0 12px 32px rgba(46,125,50,0.12);border-color:#a5d6a7;}
+  .feature-icon{margin-bottom:20px;}
+  .feature-icon svg{width:80px;height:80px;margin:auto;}
+  .feature-card h3{font-size:19px;color:#2e7d32;margin-bottom:10px;font-weight:700;}
+  .feature-card p{color:#666;font-size:14px;line-height:1.6;}
+
+  /* About */
+  .about{padding:80px 20px;background:#f1f8f2;}
+  .about-content{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+  .about-text .section-title{text-align:left;}
+  .about-text p{color:#555;margin-bottom:20px;font-size:15px;line-height:1.7;}
+  .about-list{list-style:none;display:flex;flex-direction:column;gap:14px;}
+  .about-list li{display:flex;align-items:center;gap:10px;font-size:15px;color:#333;font-weight:500;}
+  .about-visual{display:flex;justify-content:center;}
+  .about-svg{width:100%;max-width:380px;filter:drop-shadow(0 8px 24px rgba(0,0,0,0.1));}
+
+  /* Footer */
+  .footer{background:#1b5e20;color:white;padding:28px 20px;}
+  .footer-content{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;}
+  .footer-brand{display:flex;align-items:center;gap:12px;}
+  .footer-logo{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,0.3);}
+  .footer-brand p{opacity:0.8;font-size:13px;}
+  .footer-copy{opacity:0.7;font-size:13px;}
+
+  /* Responsive */
+  @media(max-width:768px){
+    .nav-links{display:none;}
+    .mobile-toggle{display:flex;}
+    .about-content{grid-template-columns:1fr;}
+    .about-text .section-title{text-align:center;}
+    .about-text{text-align:center;}
+    .about-list{align-items:center;}
+    .footer-content{flex-direction:column;text-align:center;}
+  }
+</style>
+
+<script is:inline>
+  // Mobile toggle
+  document.getElementById('mobileToggle')?.addEventListener('click', function() {
+    const links = document.querySelector('.nav-links');
+    if (links) {
+      links.style.display = links.style.display === 'flex' ? 'none' : 'flex';
+      links.style.flexDirection = 'column';
+      links.style.position = 'absolute';
+      links.style.top = '65px';
+      links.style.right = '20px';
+      links.style.background = 'white';
+      links.style.padding = '16px 24px';
+      links.style.borderRadius = '8px';
+      links.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+    }
+  });
+</script>
+
+</Layout>

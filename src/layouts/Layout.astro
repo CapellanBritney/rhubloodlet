@@ -1,0 +1,27 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = 'RHU Bloodletting Volunteer Management System — Santa Maria, Laguna' } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content={description}>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <title>{title}</title>
+  <style is:global>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;color:#333;background:#f8fdf8;line-height:1.6;}
+    a{text-decoration:none;color:inherit;}
+    img{max-width:100%;}
+  </style>
+</head>
+<body>
+  <slot />
+</body>
+</html>
